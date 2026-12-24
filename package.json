@@ -54,10 +54,10 @@
     "@deepseek-ai/schemastery": "~3.19.0"
   },
   "author": {
-    "name": "boldandigital",
-    "url": "https://github.com/boldandigital"
+    "name": "Bold and Digital",
+    "url": "https://boldandigital.com"
   },
-  "homepage": "https://github.com/boldandigital/dsh-mailgun#readme",
+  "homepage": "https://hostsalt.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/boldandigital/dsh-mailgun.git"

@@ -167,3 +167,6 @@ contribution. A React hook called from `apply` throws there ("Invalid hook
 call") and the settings section disappears without any error in the page —
 the test is what catches it.
 
+---
+
+Built by [Bold and Digital](https://boldandigital.com) and [HostSalt](https://hostsalt.com). If you like this project, please give it a star on GitHub.
